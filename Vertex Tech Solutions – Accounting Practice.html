@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vertex Tech Solutions – Accounting Practice</title>
+<style>
+:root{--bg:#f6f8f9;--card:#fff;--ink:#16252b;--mute:#5d6f76;--line:#dbe3e6;--acc:#0f766e;--accbg:#e3f4f1;--dr:#1d4ed8;--cr:#b45309;--head:#eef3f4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1719;--card:#172226;--ink:#e6eef0;--mute:#9bb0b6;--line:#2a3a40;--acc:#2dd4bf;--accbg:#12332f;--dr:#7aa2ff;--cr:#f5b25c;--head:#1d2b30}}
+:root[data-theme="dark"]{--bg:#0f1719;--card:#172226;--ink:#e6eef0;--mute:#9bb0b6;--line:#2a3a40;--acc:#2dd4bf;--accbg:#12332f;--dr:#7aa2ff;--cr:#f5b25c;--head:#1d2b30}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:860px;margin:0 auto;padding:18px 14px 48px}
+header{background:var(--acc);color:#fff;border-radius:16px;padding:20px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) header{color:#06201d}}
+header h1{margin:0 0 4px;font-size:22px}header p{margin:0;opacity:.9}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0}
+nav a{white-space:nowrap;text-decoration:none;color:var(--acc);background:var(--accbg);padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 16px}
+h2{margin:0 0 12px;font-size:18px;color:var(--acc)}
+h3{margin:14px 0 6px;font-size:14px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.sc{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--head);font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--mute)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.dr{color:var(--dr)}td.cr{color:var(--cr)}
+.ind{padding-left:26px}.note{color:var(--mute);font-style:italic;font-size:13px;padding-left:26px}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink);background:var(--head)}
+ul{margin:0;padding-left:20px}li{margin:3px 0}
+.bal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 18px}
+.bal div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:3px 0}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.t{border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13px}
+.t h4{margin:0;padding:6px 10px;background:var(--head);font-size:13px;display:flex;justify-content:space-between}
+.t h4 span{color:var(--mute);font-weight:400}
+.t .b{display:grid;grid-template-columns:1fr 1fr;min-height:46px}
+.t .b>div{padding:6px 10px}.t .b>div:first-child{border-right:2px solid var(--ink)}
+.t .b p{margin:0;display:flex;justify-content:space-between;gap:8px}
+.t .f{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);font-weight:700}
+.t .f div{padding:6px 10px}.t .f div:first-child{border-right:2px solid var(--ink)}
+.ok{background:var(--accbg);color:var(--acc);border-radius:10px;padding:10px 12px;font-weight:600;margin-top:12px}
+.tip{color:var(--mute);font-size:13px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="w">
+<header><h1>Vertex Tech Solutions</h1><p>Accounting practice problem · 5 parts with full solution · December 2024</p></header>
+<nav><a href="#problem">Problem</a><a href="#p1">1 Journal</a><a href="#p2">2 T-Accounts</a><a href="#p3">3 Unadjusted TB</a><a href="#p4">4 Adjusting</a><a href="#p5">5 Adjusted TB</a></nav>
+
+<section id="problem">
+<h2>Practice Problem</h2>
+<h3>Opening balances – Nov 30, 2024 (Rs.)</h3>
+<div class="bal" id="open"></div>
+<h3>December 2024 transactions</h3>
+<ul>
+<li><b>Dec 3:</b> IT consulting services on credit, Rs. 85,000.</li>
+<li><b>Dec 8:</b> Collected Rs. 30,000 cash from credit customers.</li>
+<li><b>Dec 12:</b> Bought office equipment Rs. 50,000: Rs. 15,000 cash + Rs. 35,000 note payable.</li>
+<li><b>Dec 18:</b> Paid Rs. 40,000 cash on accounts payable.</li>
+<li><b>Dec 22:</b> Received Rs. 60,000 cash in advance for software development next month.</li>
+<li><b>Dec 27:</b> Owner invested Rs. 100,000 cash for capital stock.</li>
+<li><b>Dec 31:</b> Paid Rs. 95,000 cash for operating expenses (utilities, rent, maintenance).</li>
+</ul>
+<h3>Adjustment data – Dec 31, 2024</h3>
+<ul>
+<li><b>Supplies:</b> Rs. 5,000 unused supplies on hand.</li>
+<li><b>Insurance:</b> Rs. 2,000 expired during December.</li>
+<li><b>Depreciation:</b> Building Rs. 3,500; Office Equipment Rs. 2,500.</li>
+<li><b>Salaries:</b> Rs. 8,000 earned but unpaid.</li>
+<li><b>Unearned revenue:</b> Rs. 25,000 of the Dec 22 advance has been earned.</li>
+</ul>
+<h3>Requirements</h3>
+<ul><li>1) General Journal · 2) T-Accounts · 3) Unadjusted Trial Balance · 4) Adjusting Entries · 5) Adjusted Trial Balance</li></ul>
+</section>
+
+<section id="p1"><h2>Part 1 · General Journal</h2><div class="sc"><table id="jr"></table></div></section>
+<section id="p2"><h2>Part 2 · T-Accounts</h2><div id="ta"></div></section>
+<section id="p3"><h2>Part 3 · Unadjusted Trial Balance</h2><div class="sc"><table id="utb"></table></div><div class="ok">Debits = Credits = Rs. 1,607,000 ✓</div></section>
+<section id="p4"><h2>Part 4 · Adjusting Journal Entries (Dec 31)</h2><div class="sc"><table id="aj"></table></div></section>
+<section id="p5"><h2>Part 5 · Adjusted Trial Balance</h2><div class="sc"><table id="atb"></table></div><div class="ok">Debits = Credits = Rs. 1,621,000 ✓</div>
+<h3>Key concepts</h3>
+<ul>
+<li><b>Asset conversions:</b> Supplies down to 5,000; Prepaid Insurance down to 22,000.</li>
+<li><b>Accruals:</b> Rs. 8,000 salaries expense and liability recognised.</li>
+<li><b>Unearned revenue:</b> Rs. 25,000 moved to earned, so Service Revenue = 110,000.</li>
+<li><b>Contra-assets:</b> Accumulated Depreciation created for Building and Equipment.</li>
+</ul></section>
+</div>
+<script>
+const f=n=>n.toLocaleString('en-US');
+const $=id=>document.getElementById(id);
+const op=[["Cash",120000],["Accounts Receivable",45000],["Supplies",18000],["Prepaid Insurance",24000],["Office Equipment",360000],["Building",800000],["Accounts Payable",65000],["Notes Payable",400000],["Capital Stock",902000]];
+$('open').innerHTML=op.map(a=>`<div><span>${a[0]}</span><b>${f(a[1])}</b></div>`).join('');
+
+function journal(el,list){
+ let h='<tr><th>Date</th><th>Account &amp; explanation</th><th class="n">Debit</th><th class="n">Credit</th></tr>';
+ list.forEach(e=>{
+  e[1].forEach((l,i)=>{
+   h+=`<tr><td>${i?'':'<b>'+e[0]+'</b>'}</td><td class="${l[1]?'':'ind'}">${l[0]}</td><td class="n dr">${l[1]?f(l[1]):''}</td><td class="n cr">${l[2]?f(l[2]):''}</td></tr>`});
+  h+=`<tr><td></td><td class="note" colspan="3">(${e[2]})</td></tr>`});
+ el.innerHTML=h;
+}
+journal($('jr'),[
+["Dec 3",[["Accounts Receivable",85000],["Service Revenue",0,85000]],"Billed clients for IT consulting services"],
+["Dec 8",[["Cash",30000],["Accounts Receivable",0,30000]],"Collected cash on account"],
+["Dec 12",[["Office Equipment",50000],["Cash",0,15000],["Notes Payable",0,35000]],"Equipment bought with cash and note payable"],
+["Dec 18",[["Accounts Payable",40000],["Cash",0,40000]],"Paid accounts payable"],
+["Dec 22",[["Cash",60000],["Unearned Service Revenue",0,60000]],"Advance payment for future services"],
+["Dec 27",[["Cash",100000],["Capital Stock",0,100000]],"Owner invested additional cash"],
+["Dec 31",[["Operating Expenses",95000],["Cash",0,95000]],"Paid monthly operating expenses"]]);
+journal($('aj'),[
+["Dec 31",[["Supplies Expense (18,000 – 5,000)",13000],["Supplies",0,13000]],"Supplies used during December"],
+["Dec 31",[["Insurance Expense",2000],["Prepaid Insurance",0,2000]],"Expired insurance"],
+["Dec 31",[["Depreciation Expense – Building",3500],["Accumulated Depreciation – Building",0,3500]],"Monthly building depreciation"],
+["Dec 31",[["Depreciation Expense – Office Equipment",2500],["Accumulated Depreciation – Office Equipment",0,2500]],"Monthly equipment depreciation"],
+["Dec 31",[["Salaries Expense",8000],["Salaries Payable",0,8000]],"Accrued unpaid salaries"],
+["Dec 31",[["Unearned Service Revenue",25000],["Service Revenue",0,25000]],"Earned portion of advance revenue"]]);
+
+const T=[
+["Cash","Asset",[["Bal 11/30",120000],["Dec 8",30000],["Dec 22",60000],["Dec 27",100000]],[["Dec 12",15000],["Dec 18",40000],["Dec 31",95000]],"d",160000],
+["Accounts Receivable","Asset",[["Bal 11/30",45000],["Dec 3",85000]],[["Dec 8",30000]],"d",100000],
+["Supplies","Asset",[["Bal 11/30",18000]],[],"d",18000],
+["Prepaid Insurance","Asset",[["Bal 11/30",24000]],[],"d",24000],
+["Office Equipment","Asset",[["Bal 11/30",360000],["Dec 12",50000]],[],"d",410000],
+["Building","Asset",[["Bal 11/30",800000]],[],"d",800000],
+["Accounts Payable","Liability",[["Dec 18",40000]],[["Bal 11/30",65000]],"c",25000],
+["Notes Payable","Liability",[],[["Bal 11/30",400000],["Dec 12",35000]],"c",435000],
+["Unearned Service Revenue","Liability",[],[["Dec 22",60000]],"c",60000],
+["Capital Stock","Equity",[],[["Bal 11/30",902000],["Dec 27",100000]],"c",1002000],
+["Service Revenue","Revenue",[],[["Dec 3",85000]],"c",85000],
+["Operating Expenses","Expense",[["Dec 31",95000]],[],"d",95000]];
+const col=a=>a.map(x=>`<p><span>${x[0]}</span><span>${f(x[1])}</span></p>`).join('');
+$('ta').innerHTML='<div class="tg">'+T.map(t=>`<div class="t"><h4>${t[0]}<span>${t[1]}</span></h4><div class="b"><div>${col(t[2])}</div><div>${col(t[3])}</div></div><div class="f"><div>${t[4]=='d'?'Bal 12/31 '+f(t[5]):''}</div><div>${t[4]=='c'?'Bal 12/31 '+f(t[5]):''}</div></div></div>`).join('')+'</div>';
+
+function tb(el,rows){
+ let d=0,c=0,h='<tr><th>Account</th><th class="n">Debit (Rs.)</th><th class="n">Credit (Rs.)</th></tr>';
+ rows.forEach(r=>{d+=r[1]||0;c+=r[2]||0;h+=`<tr><td>${r[0]}</td><td class="n dr">${r[1]?f(r[1]):''}</td><td class="n cr">${r[2]?f(r[2]):''}</td></tr>`});
+ h+=`<tr class="tot"><td>Total</td><td class="n">${f(d)}</td><td class="n">${f(c)}</td></tr>`;
+ el.innerHTML=h;
+}
+tb($('utb'),[["Cash",160000],["Accounts Receivable",100000],["Supplies",18000],["Prepaid Insurance",24000],["Office Equipment",410000],["Building",800000],["Accounts Payable",0,25000],["Notes Payable",0,435000],["Unearned Service Revenue",0,60000],["Capital Stock",0,1002000],["Service Revenue",0,85000],["Operating Expenses",95000]]);
+tb($('atb'),[["Cash",160000],["Accounts Receivable",100000],["Supplies (18,000 – 13,000)",5000],["Prepaid Insurance (24,000 – 2,000)",22000],["Office Equipment",410000],["Accum. Depreciation – Office Equipment",0,2500],["Building",800000],["Accum. Depreciation – Building",0,3500],["Accounts Payable",0,25000],["Notes Payable",0,435000],["Salaries Payable",0,8000],["Unearned Service Revenue (60,000 – 25,000)",0,35000],["Capital Stock",0,1002000],["Service Revenue (85,000 + 25,000)",0,110000],["Operating Expenses",95000],["Supplies Expense",13000],["Insurance Expense",2000],["Depreciation Expense – Building",3500],["Depreciation Expense – Office Equipment",2500],["Salaries Expense",8000]]);
+</script>
+</body>
+</html>
